@@ -1,0 +1,10 @@
+version: '3.8'
+services:
+  api:
+    build:
+      context: ./api-server
+    image: k6-demo-api
+    ports:
+      - "3000:3000"
+    environment:
+      - PORT=3000
